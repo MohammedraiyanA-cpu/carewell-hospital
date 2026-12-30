@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CareWell Hospital — 24/7 emergency care, specialist doctors, and online appointment booking.">
+<meta property="og:title" content="CareWell Hospital | Caring for You, Every Day">
+<meta property="og:description" content="Trusted specialists, modern diagnostics, and easy online appointment booking.">
+<meta property="og:image" content="images/hero.png">
+  <title>CareWell Hospital</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+
+<body>
+
+ <!-- 1. Dark Teal Utility Top Bar -->
+  <div class="cw-topbar">
+    <div class="cw-topbar-inner">
+      <div class="cw-topbar-group">
+        <a href="tel:108" class="cw-topbar-link cw-emergency">
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          Emergency: 108
+        </a>
+        <a href="tel:+914310000000" class="cw-topbar-link cw-hide-xs">
+          Helpdesk: +91 431 000 0000
+        </a>
+      </div>
+
+      <div class="cw-topbar-group">
+        <span class="cw-topbar-text cw-hide-xs">Open 24 hours, every day</span>
+        <a href="contact.html#map" class="cw-topbar-link cw-hide-sm">
+          <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+          Directions
+        </a>
+        <a href="contact.html#callback" class="cw-topbar-link cw-topbar-callback">
+          <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+          Request Call Back
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Sticky Main Header With Mega-Menus & Icon Dropdown -->
+  <header class="cw-header" id="cwHeader">
+    <div class="cw-header-inner">
+
+      <!-- Brand Logo (matches your existing CareWell mark) -->
+      <a href="index.html" class="cw-brand" aria-label="CareWell Hospital home">
+        <svg class="cw-brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#0d5c63"/>
+          <path d="M18 9.5V26.5M9.5 18H26.5" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
+        </svg>
+        <span class="cw-brand-name">CareWell</span>
+      </a>
+
+      <!-- Main Navigation -->
+      <nav class="cw-nav" id="cwNav" aria-label="Primary navigation">
+
+        <!-- Menu 1: Specialities (WIDE MEGA-MENU — Mayo + Cleveland style) -->
+        <div class="cw-nav-item is-mega">
+          <button
+            type="button"
+            class="cw-nav-trigger"
+            aria-expanded="false"
+            aria-controls="menuSpecialities"
+          >
+            Specialities
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuSpecialities">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Core Care</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#cardiology">Cardiology</a></li>
+                    <li><a href="departments.html#paediatrics">Paediatrics</a></li>
+                    <li><a href="departments.html#orthopaedics">Orthopaedics</a></li>
+                    <li><a href="departments.html#neurology">Neurology</a></li>
+                    <li><a href="departments.html#general-medicine">General Medicine</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">More Specialities</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#eye-care">Eye Care</a></li>
+                    <li><a href="departments.html#maternity">Maternity</a></li>
+                    <li><a href="departments.html#dermatology">Dermatology</a></li>
+                    <li><a href="departments.html#dental-care">Dental Care</a></li>
+                    <li><a href="departments.html" class="cw-all-link">View all 9 departments &rarr;</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card">
+                  <span class="material-symbols-outlined cw-highlight-icon" aria-hidden="true">search</span>
+                  <h3>Not sure which specialist you need?</h3>
+                  <p>Search by everyday symptoms like knee pain, fever, or migraines to find the right doctor fast.</p>
+                  <a href="doctors.html" class="cw-highlight-btn">
+                    Search by symptom
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu 2: Services (ICON DROPDOWN — Medanta style) -->
+        <div class="cw-nav-item">
+          <button
+            type="button"
+            class="cw-nav-trigger"
+            aria-expanded="false"
+            aria-controls="menuServices"
+          >
+            Services
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-dropdown" id="menuServices">
+            <div class="cw-panel cw-panel-compact">
+              <a href="services.html#packages" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">health_and_safety</span>
+                <span>
+                  <strong>Health Checkup Packages</strong>
+                  <small>Basic, family &amp; senior screenings</small>
+                </span>
+              </a>
+
+              <a href="services.html#diagnostics" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">biotech</span>
+                <span>
+                  <strong>Lab Tests &amp; Diagnostics</strong>
+                  <small>Blood tests, ECG &amp; imaging</small>
+                </span>
+              </a>
+
+              <a href="services.html#reports" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">description</span>
+                <span>
+                  <strong>Download Lab Reports</strong>
+                  <small>Quick online report lookup</small>
+                </span>
+              </a>
+
+              <a href="services.html#insurance" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                <span>
+                  <strong>Insurance &amp; Cashless Billing</strong>
+                  <small>Paperwork &amp; desk help</small>
+                </span>
+              </a>
+
+              <a href="services.html#pharmacy" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">local_pharmacy</span>
+                <span>
+                  <strong>24/7 Pharmacy &amp; Emergency</strong>
+                  <small>Round-the-clock care support</small>
+                </span>
+              </a>
+
+              <a href="services.html#visiting-hours" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                <span>
+                  <strong>Visiting Hours &amp; Patient Guide</strong>
+                  <small>Timings, lifts &amp; parking</small>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Link: Doctors -->
+        <a href="doctors.html" class="cw-nav-link">Doctors</a>
+
+        <!-- Menu 3: Health Library (MINI MEGA-MENU — Mayo style) -->
+        <div class="cw-nav-item is-mega">
+          <button
+            type="button"
+            class="cw-nav-trigger"
+            aria-expanded="false"
+            aria-controls="menuLibrary"
+          >
+            Health Library
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuLibrary">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Browse Topics</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#heart-health">Heart Health</a></li>
+                    <li><a href="health-library.html#child-care">Child Care &amp; Vaccines</a></li>
+                    <li><a href="health-library.html#bone-joint">Bone &amp; Joint Pain</a></li>
+                    <li><a href="health-library.html#fevers-diabetes">Common Fevers &amp; Diabetes</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">Quick Guides</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#conditions-az">A&ndash;Z Conditions Directory</a></li>
+                    <li><a href="health-library.html#er-vs-opd">ER vs. OPD Guide</a></li>
+                    <li><a href="health-library.html#preventive-tips">Preventive Health Tips</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card cw-highlight-article">
+                  <span class="cw-article-tag">Featured Guide</span>
+                  <h3>When should you get a routine heart check?</h3>
+                  <p>Simple signs, recommended ages, and what happens during a basic ECG visit.</p>
+                  <a href="health-library.html#heart-check-guide" class="cw-highlight-btn">
+                    Read guide
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Links: About & Contact -->
+        <a href="index.html#about" class="cw-nav-link">About</a>
+        <a href="contact.html" class="cw-nav-link">Contact</a>
+
+        <!-- Mobile-only Book button inside the drawer -->
+        <a href="contact.html#book" class="cw-book-btn cw-book-mobile">Book Appointment</a>
+      </nav>
+
+      <!-- Desktop Book Button + Mobile Hamburger -->
+      <div class="cw-header-right">
+        <a href="contact.html#book" class="cw-book-btn cw-book-desktop">Book Appointment</a>
+        <button
+          type="button"
+          class="cw-hamburger"
+          id="cwHamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="cwNav"
+        >
+          <span class="material-symbols-outlined" id="cwHamburgerIcon" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+     
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Caring for you, every day</h1>
+      <p>Trusted doctors, modern facilities and a team that listens, open around the clock for you and your family.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn">Book Appointment</a>
+        <a href="tel:5550100100" class="btn btn-emergency">Emergency Call</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/hero.png" alt="A friendly doctor greeting a patient in a bright hospital corridor">
+    </div>
+  </section>
+
+  <section class="quick">
+    <a href="contact.html" class="quick-item">
+      <span class="material-symbols-outlined">calendar_month</span>
+      <p>Book an appointment</p>
+    </a>
+    <a href="doctors.html" class="quick-item">
+      <span class="material-symbols-outlined">person_search</span>
+      <p>Find a doctor</p>
+    </a>
+    <a href="contact.html" class="quick-item">
+      <span class="material-symbols-outlined">science</span>
+      <p>Book a test</p>
+    </a>
+    <a href="contact.html" class="quick-item">
+      <span class="material-symbols-outlined">description</span>
+      <p>Download reports</p>
+    </a>
+  </section>
+
+  <div class="cw-home-search-wrap">
+  <div class="cw-wrap">
+    <form class="cw-home-search" action="doctors.html" method="get" role="search">
+      <label for="cwHomeQuery" class="cw-sr-only">Search doctors by specialty or name</label>
+      <input
+        type="search"
+        id="cwHomeQuery"
+        name="q"
+        placeholder='Find a specialist (e.g. "Cardiology", "Dr. Arjun")'
+      >
+      <button type="submit" class="cw-btn cw-btn-solid">Search Doctors</button>
+    </form>
+  </div>
+</div>
+
+  <section class="departments" id="departments">
+    <h2>Our departments</h2>
+    <p class="section-intro">Specialist care under one roof, with experienced teams in every field.</p>
+
+    <div class="dept-grid">
+      <div class="dept">
+        <span class="material-symbols-outlined">monitor_heart</span>
+        <h3>Cardiology</h3>
+        <p>Heart checks, ECG, echo tests, and long-term care for heart conditions.</p>
+        <a href="contact.html?dept=Cardiology" class="dept-link">Book consultation &rarr;</a>
+      </div>
+      <div class="dept">
+        <span class="material-symbols-outlined">child_care</span>
+        <h3>Paediatrics</h3>
+        <p>Gentle care for babies, children, and teenagers, including vaccinations.</p>
+        <a href="contact.html?dept=Paediatrics" class="dept-link">Book consultation &rarr;</a>
+      </div>
+      <div class="dept">
+        <span class="material-symbols-outlined">healing</span>
+        <h3>Orthopaedics</h3>
+        <p>Treatment for bones, joints, fractures, and sports injuries.</p>
+        <a href="contact.html?dept=Orthopaedics" class="dept-link">Book consultation &rarr;</a>
+      </div>
+    </div>
+
+    <div class="dept-more">
+      <a href="departments.html" class="btn">View all departments</a>
+    </div>
+  </section>
+
+  <section class="doctors" id="doctors">
+    <h2>Meet our doctors</h2>
+    <p class="section-intro">Experienced specialists who take the time to listen.</p>
+
+    <div class="doctor-grid">
+      <div class="doctor">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (1).jpg" alt="Dr. Meera Nair, cardiologist">
+        </div>
+        <h3>Dr. Meera Nair</h3>
+        <p class="speciality">Cardiology</p>
+        <p class="timing">Mon to Fri, 9 am to 1 pm</p>
+        <a href="doctors.html" class="profile-btn" style="text-align: center; text-decoration: none;">View profile</a>
+      </div>
+
+      <div class="doctor">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (2).jpg" alt="Dr. Arjun Rao, paediatrician">
+        </div>
+        <h3>Dr. Arjun Rao</h3>
+        <p class="speciality">Paediatrics</p>
+        <p class="timing">Mon to Sat, 10 am to 4 pm</p>
+        <a href="doctors.html" class="profile-btn" style="text-align: center; text-decoration: none;">View profile</a>
+      </div>
+
+      <div class="doctor">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (3).jpg" alt="Dr. Salma Khan, orthopaedic surgeon">
+        </div>
+        <h3>Dr. Salma Khan</h3>
+        <p class="speciality">Orthopaedics</p>
+        <p class="timing">Tue to Sat, 11 am to 5 pm</p>
+        <a href="doctors.html" class="profile-btn" style="text-align: center; text-decoration: none;">View profile</a>
+      </div>
+
+      <div class="doctor">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (4).jpg" alt="Dr. Kiran Das, neurologist">
+        </div>
+        <h3>Dr. Kiran Das</h3>
+        <p class="speciality">Neurology</p>
+        <p class="timing">Mon, Wed, Fri, 2 pm to 6 pm</p>
+        <a href="doctors.html" class="profile-btn" style="text-align: center; text-decoration: none;">View profile</a>
+      </div>
+    </div>
+
+    <div class="dept-more">
+      <a href="doctors.html" class="btn">View all doctors</a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-image">
+        <img src="images/about.jpg" alt="Bright, modern CareWell Hospital reception area">
+      </div>
+      <div class="about-text">
+        <p class="section-tag">About CareWell</p>
+        <h2>Modern care built around people</h2>
+        <p>Founded to make specialist healthcare calm, clear, and accessible, CareWell Hospital brings experienced doctors and modern diagnostics together under one roof. From routine check-ups to 24/7 emergency support, every patient is treated with time and respect.</p>
+
+        <div class="stats-grid">
+          <div class="stat">
+            <h3><span class="stat-number" data-target="18">0</span>+</h3>
+            <p>Years of care</p>
+          </div>
+          <div class="stat">
+            <h3><span class="stat-number" data-target="45">0</span>+</h3>
+            <p>Specialist doctors</p>
+          </div>
+          <div class="stat">
+            <h3><span class="stat-number" data-target="120">0</span></h3>
+            <p>Inpatient beds</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <h2>What our patients say</h2>
+    <p class="section-intro">Feedback from families who trusted us with their care.</p>
+
+    <div class="review-grid">
+      <div class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+        </div>
+        <p class="review-quote">"The cardiology team explained every test clearly and never rushed our questions. We felt supported from reception to discharge."</p>
+        <p class="review-author">Lakshmi Narayanan</p>
+        <p class="review-dept">Cardiology patient</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+        </div>
+        <p class="review-quote">"Bringing my son to Paediatrics was stress-free. Dr. Arjun was patient, gentle, and the lab reports arrived the same afternoon."</p>
+        <p class="review-author">Rohan Kulkarni</p>
+        <p class="review-dept">Paediatrics parent</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+        </div>
+        <p class="review-quote">"Clean rooms, clear billing with zero surprises, and kind nurses during my knee recovery. Easily the calmest hospital visit I have had."</p>
+        <p class="review-author">Fatima Begum</p>
+        <p class="review-dept">Orthopaedics patient</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+
+    <div class="footer-cards">
+      <a href="doctors.html" class="footer-card">
+        <span class="material-symbols-outlined">stethoscope</span>
+        <span>Find a doctor</span>
+        <span class="material-symbols-outlined arrow">arrow_forward</span>
+      </a>
+      <a href="contact.html" class="footer-card">
+        <span class="material-symbols-outlined">science</span>
+        <span>Book a test</span>
+        <span class="material-symbols-outlined arrow">arrow_forward</span>
+      </a>
+      <a href="contact.html" class="footer-card">
+        <span class="material-symbols-outlined">mail</span>
+        <span>Get free health tips</span>
+        <span class="material-symbols-outlined arrow">arrow_forward</span>
+      </a>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3 class="footer-logo">CareWell</h3>
+        <p>Trusted care for you and your family, every day of the year.</p>
+      </div>
+      <div>
+        <h4>Patients and visitors</h4>
+        <a href="index.html#contact">Book an appointment</a>
+        <a href="#">Visiting hours</a>
+        <a href="#">Insurance and billing</a>
+        <a href="#">Reports and results</a>
+      </div>
+      <div>
+        <h4>Care</h4>
+        <a href="departments.html">All departments</a>
+        <a href="doctors.html">Our doctors</a>
+        <a href="#">Emergency care</a>
+        <a href="#">Health packages</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>12 Lake Road, Greenfield</p>
+        <p>Emergency: (555) 010-0100</p>
+        <p>Open 24 hours, every day</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 CareWell Hospital</p>
+      <p>A fictional hospital created for a portfolio project</p>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+
+
+</html>

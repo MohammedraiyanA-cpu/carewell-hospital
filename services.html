@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CareWell Hospital services — health checkup packages, lab diagnostics, report lookup, cashless insurance guidance, 24/7 pharmacy, and visiting hours.">
+  <title>Services — CareWell Hospital</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Shared Phase 2 Top Bar -->
+  <div class="cw-topbar">
+    <div class="cw-topbar-inner">
+      <div class="cw-topbar-group">
+        <a href="tel:108" class="cw-topbar-link cw-emergency">
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          Emergency: 108
+        </a>
+        <a href="tel:+914310000000" class="cw-topbar-link cw-hide-xs">
+          Helpdesk: +91 431 000 0000
+        </a>
+      </div>
+
+      <div class="cw-topbar-group">
+        <span class="cw-topbar-text cw-hide-xs">Open 24 hours, every day</span>
+        <a href="contact.html#map" class="cw-topbar-link cw-hide-sm">
+          <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+          Directions
+        </a>
+        <a href="contact.html#callback" class="cw-topbar-link cw-topbar-callback">
+          <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+          Request Call Back
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Phase 2 Header -->
+  <header class="cw-header" id="cwHeader">
+    <div class="cw-header-inner">
+
+      <a href="index.html" class="cw-brand" aria-label="CareWell Hospital home">
+        <svg class="cw-brand-mark" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#0d5c63"/>
+          <path d="M18 9.5V26.5M9.5 18H26.5" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
+        </svg>
+        <span class="cw-brand-name">CareWell</span>
+      </a>
+
+      <nav class="cw-nav" id="cwNav" aria-label="Primary navigation">
+
+        <!-- Menu 1: Specialities -->
+        <div class="cw-nav-item is-mega">
+          <button type="button" class="cw-nav-trigger" aria-expanded="false" aria-controls="menuSpecialities">
+            Specialities
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuSpecialities">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Core Care</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#cardiology">Cardiology</a></li>
+                    <li><a href="departments.html#paediatrics">Paediatrics</a></li>
+                    <li><a href="departments.html#orthopaedics">Orthopaedics</a></li>
+                    <li><a href="departments.html#neurology">Neurology</a></li>
+                    <li><a href="departments.html#general-medicine">General Medicine</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">More Specialities</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#eye-care">Eye Care</a></li>
+                    <li><a href="departments.html#maternity">Maternity</a></li>
+                    <li><a href="departments.html#dermatology">Dermatology</a></li>
+                    <li><a href="departments.html#dental-care">Dental Care</a></li>
+                    <li><a href="departments.html" class="cw-all-link">View all 9 departments &rarr;</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card">
+                  <span class="material-symbols-outlined cw-highlight-icon" aria-hidden="true">search</span>
+                  <h3>Not sure which specialist you need?</h3>
+                  <p>Search by everyday symptoms like knee pain, fever, or migraines to find the right doctor fast.</p>
+                  <a href="doctors.html" class="cw-highlight-btn">
+                    Search by symptom
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu 2: Services -->
+        <div class="cw-nav-item">
+          <button type="button" class="cw-nav-trigger" aria-expanded="false" aria-controls="menuServices">
+            Services
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-dropdown" id="menuServices">
+            <div class="cw-panel cw-panel-compact">
+              <a href="services.html#packages" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">health_and_safety</span>
+                <span>
+                  <strong>Health Checkup Packages</strong>
+                  <small>Basic, family &amp; senior screenings</small>
+                </span>
+              </a>
+
+              <a href="services.html#diagnostics" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">biotech</span>
+                <span>
+                  <strong>Lab Tests &amp; Diagnostics</strong>
+                  <small>Blood tests, ECG &amp; imaging</small>
+                </span>
+              </a>
+
+              <a href="services.html#reports" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">description</span>
+                <span>
+                  <strong>Download Lab Reports</strong>
+                  <small>Quick online report lookup</small>
+                </span>
+              </a>
+
+              <a href="services.html#insurance" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                <span>
+                  <strong>Insurance &amp; Cashless Billing</strong>
+                  <small>Paperwork &amp; desk help</small>
+                </span>
+              </a>
+
+              <a href="services.html#pharmacy" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">local_pharmacy</span>
+                <span>
+                  <strong>24/7 Pharmacy &amp; Emergency</strong>
+                  <small>Round-the-clock care support</small>
+                </span>
+              </a>
+
+              <a href="services.html#visiting-hours" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                <span>
+                  <strong>Visiting Hours &amp; Patient Guide</strong>
+                  <small>Timings, lifts &amp; parking</small>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="doctors.html" class="cw-nav-link">Doctors</a>
+
+        <!-- Menu 3: Health Library -->
+        <div class="cw-nav-item is-mega">
+          <button type="button" class="cw-nav-trigger" aria-expanded="false" aria-controls="menuLibrary">
+            Health Library
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuLibrary">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Browse Topics</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#heart-health">Heart Health</a></li>
+                    <li><a href="health-library.html#child-care">Child Care &amp; Vaccines</a></li>
+                    <li><a href="health-library.html#bone-joint">Bone &amp; Joint Pain</a></li>
+                    <li><a href="health-library.html#fevers-diabetes">Common Fevers &amp; Diabetes</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">Quick Guides</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#conditions-az">A&ndash;Z Conditions Directory</a></li>
+                    <li><a href="health-library.html#er-vs-opd">ER vs. OPD Guide</a></li>
+                    <li><a href="health-library.html#preventive-tips">Preventive Health Tips</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card cw-highlight-article">
+                  <span class="cw-article-tag">Featured Guide</span>
+                  <h3>When should you get a routine heart check?</h3>
+                  <p>Simple signs, recommended ages, and what happens during a basic ECG visit.</p>
+                  <a href="health-library.html#heart-check-guide" class="cw-highlight-btn">
+                    Read guide
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="index.html#about" class="cw-nav-link">About</a>
+        <a href="contact.html" class="cw-nav-link">Contact</a>
+        <a href="contact.html#book" class="cw-book-btn cw-book-mobile">Book Appointment</a>
+      </nav>
+
+      <div class="cw-header-right">
+        <a href="contact.html#book" class="cw-book-btn cw-book-desktop">Book Appointment</a>
+        <button type="button" class="cw-hamburger" id="cwHamburger" aria-label="Open menu" aria-expanded="false" aria-controls="cwNav">
+          <span class="material-symbols-outlined" id="cwHamburgerIcon" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="cw-page">
+
+    <!-- Page Intro + Quick Jump Pills -->
+    <section class="cw-page-hero">
+      <div class="cw-wrap">
+        <nav class="cw-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Services</span>
+        </nav>
+
+        <h1>Patient Services &amp; Support</h1>
+        <p class="cw-page-lead">
+          Everything outside your doctor consultation&mdash;preventive checkups, lab tests, online report lookup, insurance paperwork, and visiting timings in one calm place.
+        </p>
+
+        <div class="cw-jump-pills" aria-label="Jump to service section">
+          <a href="#packages">Health Packages</a>
+          <a href="#diagnostics">Lab Diagnostics</a>
+          <a href="#reports">Download Reports</a>
+          <a href="#insurance">Insurance</a>
+          <a href="#pharmacy">24/7 Pharmacy</a>
+          <a href="#visiting-hours">Visiting Hours</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Health Checkup Packages (#packages) -->
+    <section class="cw-section" id="packages">
+      <div class="cw-wrap">
+        <div class="cw-section-head">
+          <p class="cw-eyebrow">Preventive Care</p>
+          <h2>Health Checkup Packages</h2>
+          <p>Simple screenings designed for routine annual visits. All prices below are sample demo figures.</p>
+        </div>
+
+        <div class="cw-pkg-grid">
+          <article class="cw-pkg-card">
+            <span class="cw-pkg-badge">Everyday</span>
+            <h3>Basic Health Check</h3>
+            <p class="cw-pkg-price">&#8377;1,499 <small>demo price</small></p>
+            <ul class="cw-check-list">
+              <li>Complete blood count (CBC)</li>
+              <li>Fasting blood sugar &amp; HbA1c</li>
+              <li>Lipid (cholesterol) profile</li>
+              <li>Blood pressure &amp; BMI check</li>
+              <li>General physician review</li>
+            </ul>
+            <a href="contact.html#book" class="cw-btn cw-btn-outline">Book This Package</a>
+          </article>
+
+          <article class="cw-pkg-card is-featured">
+            <span class="cw-pkg-badge is-solid">Most Chosen</span>
+            <h3>Complete Family Check</h3>
+            <p class="cw-pkg-price">&#8377;3,499 <small>demo price</small></p>
+            <ul class="cw-check-list">
+              <li>Everything in Basic Health Check</li>
+              <li>Thyroid profile (TSH, T3, T4)</li>
+              <li>Liver &amp; kidney function tests</li>
+              <li>12-lead ECG &amp; chest X-ray</li>
+              <li>Specialist consultation follow-up</li>
+            </ul>
+            <a href="contact.html#book" class="cw-btn cw-btn-solid">Book This Package</a>
+          </article>
+
+          <article class="cw-pkg-card">
+            <span class="cw-pkg-badge">Ages 60+</span>
+            <h3>Senior Wellness Screen</h3>
+            <p class="cw-pkg-price">&#8377;2,799 <small>demo price</small></p>
+            <ul class="cw-check-list">
+              <li>Blood sugar, kidney &amp; liver panel</li>
+              <li>Heart screening (ECG + BP review)</li>
+              <li>Vitamin D &amp; B12 check</li>
+              <li>Bone density / joint review</li>
+              <li>Printed medication summary</li>
+            </ul>
+            <a href="contact.html#book" class="cw-btn cw-btn-outline">Book This Package</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Lab Tests & Diagnostics (#diagnostics) -->
+    <section class="cw-section cw-section-alt" id="diagnostics">
+      <div class="cw-wrap">
+        <div class="cw-section-head">
+          <p class="cw-eyebrow">Diagnostics</p>
+          <h2>Lab Tests &amp; Imaging</h2>
+          <p>Walk-in morning sample collection available for fasting blood tests, with digital report sharing.</p>
+        </div>
+
+        <div class="cw-diag-grid">
+          <article class="cw-diag-card">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">water_drop</span>
+            <h3>Blood &amp; Urine Labs</h3>
+            <p>Routine CBC, diabetes, thyroid, vitamin panels, and fever infection screenings.</p>
+          </article>
+
+          <article class="cw-diag-card">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">ecg_heart</span>
+            <h3>Cardiac Diagnostics</h3>
+            <p>Resting ECG, blood pressure monitoring, and scheduled echocardiogram reviews.</p>
+          </article>
+
+          <article class="cw-diag-card">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">radiology</span>
+            <h3>Digital X-Ray</h3>
+            <p>Low-dose chest, spine, and joint imaging with fast turnaround for OPD patients.</p>
+          </article>
+
+          <article class="cw-diag-card">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">monitor_heart</span>
+            <h3>Ultrasound &amp; Scans</h3>
+            <p>Abdominal, thyroid, and maternity ultrasound scans by appointment.</p>
+          </article>
+
+          <article class="cw-diag-card">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">vaccines</span>
+            <h3>Immunisation Desk</h3>
+            <p>Childhood vaccination schedule tracking and recommended adult flu shots.</p>
+          </article>
+
+          <article class="cw-diag-card">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">home_health</span>
+            <h3>Home Sample Pickup</h3>
+            <p>Morning nurse visits within local Tiruchirappalli limits (call helpdesk to schedule).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Download Lab Reports (#reports) -->
+    <section class="cw-section" id="reports">
+      <div class="cw-wrap">
+        <div class="cw-report-box">
+          <div class="cw-report-copy">
+            <p class="cw-eyebrow">Online Access</p>
+            <h2>Download Lab Reports</h2>
+            <p>Enter your sample Patient ID (e.g. <strong>CW-1042</strong>) or registered mobile number to preview how online report lookup works.</p>
+          </div>
+
+          <form id="cwReportForm" class="cw-report-form" novalidate>
+            <label for="cwReportInput" class="cw-sr-only">Patient ID or registered phone number</label>
+            <div class="cw-report-row">
+              <input type="text" id="cwReportInput" placeholder="Patient ID (e.g. CW-1042) or phone number">
+              <button type="submit" class="cw-btn cw-btn-solid">Find Reports</button>
+            </div>
+            <p id="cwReportMsg" class="cw-report-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Insurance & Cashless Billing (#insurance) -->
+    <section class="cw-section cw-section-alt" id="insurance">
+      <div class="cw-wrap cw-split-grid">
+        <div>
+          <p class="cw-eyebrow">Billing Support</p>
+          <h2>Insurance &amp; Cashless Billing</h2>
+          <p class="cw-body-text">
+            Our dedicated insurance desk guides families through pre-authorisation paperwork and itemized discharge bills so there are fewer last-minute surprises.
+          </p>
+          <ul class="cw-check-list">
+            <li>Pre-authorisation assistance for planned admissions</li>
+            <li>Emergency admission intimation support</li>
+            <li>Itemized printed receipts for reimbursement claims</li>
+            <li>Helpdesk open Mon&ndash;Sat, 9:00 AM &ndash; 6:00 PM</li>
+          </ul>
+        </div>
+
+        <aside class="cw-info-panel">
+          <h3>Documents to bring with you</h3>
+          <ul class="cw-bullet-list">
+            <li>Government photo ID (Aadhaar, PAN, or Passport)</li>
+            <li>Active health insurance card or policy e-copy</li>
+            <li>Previous prescriptions, lab reports, or scan films</li>
+            <li>Referral note from your doctor, if any</li>
+          </ul>
+          <a href="contact.html#callback" class="cw-text-link">Ask the billing desk to call you &rarr;</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5. 24/7 Pharmacy & Emergency (#pharmacy) -->
+    <section class="cw-section" id="pharmacy">
+      <div class="cw-wrap cw-split-grid">
+        <article class="cw-urgent-card">
+          <span class="material-symbols-outlined cw-card-icon cw-icon-red" aria-hidden="true">emergency</span>
+          <h2>24/7 Emergency &amp; Ambulance</h2>
+          <p>Round-the-clock triage team, trauma bay, and oxygen-equipped ambulance dispatch for urgent medical situations.</p>
+          <div class="cw-card-actions">
+            <a href="tel:108" class="cw-btn cw-btn-red">Call Ambulance: 108</a>
+          </div>
+        </article>
+
+        <article class="cw-info-panel">
+          <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">local_pharmacy</span>
+          <h2>In-House 24/7 Pharmacy</h2>
+          <p>Stocked with essential prescriptions, paediatric syrups, surgical supplies, and chronic care refills right beside the main lobby.</p>
+          <ul class="cw-bullet-list">
+            <li>Open all day, including Sundays and public holidays</li>
+            <li>Clear printed dosage labels in English &amp; Tamil on request</li>
+            <li>Desk line: <a href="tel:+914310000000">+91 431 000 0000</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Visiting Hours & Patient Guide (#visiting-hours) -->
+    <section class="cw-section cw-section-alt" id="visiting-hours">
+      <div class="cw-wrap">
+        <div class="cw-section-head">
+          <p class="cw-eyebrow">Patient Guide</p>
+          <h2>Visiting Hours &amp; Campus Access</h2>
+          <p>Helpful everyday details for patients and accompanying family members.</p>
+        </div>
+
+        <div class="cw-visit-cards">
+          <article class="cw-diag-card">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">schedule</span>
+            <h3>OPD &amp; Ward Timings</h3>
+            <p><strong>OPD:</strong> Mon&ndash;Sat, 8:00 AM &ndash; 8:00 PM</p>
+            <p><strong>General Wards:</strong> 4:00 PM &ndash; 7:00 PM</p>
+            <p><strong>ICU:</strong> 11:00 AM &ndash; 11:30 AM &amp; 5:00 PM &ndash; 5:30 PM</p>
+          </article>
+
+          <article class="cw-diag-card">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">accessible</span>
+            <h3>Accessibility &amp; Lifts</h3>
+            <p>Step-free ramps, wheelchairs available at reception, wide elevators, and clear corridor signage across every floor.</p>
+          </article>
+
+          <article class="cw-diag-card">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">local_parking</span>
+            <h3>Parking &amp; Drop-Off</h3>
+            <p>Shaded vehicle drop-off lane right outside the Emergency and OPD entrances, plus separate two-wheeler and car parking.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Simple Matching Footer (replace with your index.html footer if you prefer) -->
+  <footer class="cw-page-footer">
+    <div class="cw-wrap cw-footer-row">
+      <div>
+        <strong>CareWell Hospital</strong>
+        <p>Portfolio demo page &mdash; Tiruchirappalli (sample timings, prices &amp; phone numbers).</p>
+      </div>
+      <div class="cw-footer-links">
+        <a href="index.html">Home</a>
+        <a href="departments.html">Departments</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

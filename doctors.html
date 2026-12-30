@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctors | CareWell Hospital</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 1. Dark Teal Utility Top Bar -->
+  <div class="cw-topbar">
+    <div class="cw-topbar-inner">
+      <div class="cw-topbar-group">
+        <a href="tel:108" class="cw-topbar-link cw-emergency">
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          Emergency: 108
+        </a>
+        <a href="tel:+914310000000" class="cw-topbar-link cw-hide-xs">
+          Helpdesk: +91 431 000 0000
+        </a>
+      </div>
+
+      <div class="cw-topbar-group">
+        <span class="cw-topbar-text cw-hide-xs">Open 24 hours, every day</span>
+        <a href="contact.html#map" class="cw-topbar-link cw-hide-sm">
+          <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+          Directions
+        </a>
+        <a href="contact.html#callback" class="cw-topbar-link cw-topbar-callback">
+          <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+          Request Call Back
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Sticky Main Header With Mega-Menus & Icon Dropdown -->
+  <header class="cw-header" id="cwHeader">
+    <div class="cw-header-inner">
+
+      <!-- Brand Logo (matches your existing CareWell mark) -->
+      <a href="index.html" class="cw-brand" aria-label="CareWell Hospital home">
+        <svg class="cw-brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#0d5c63" />
+          <path d="M18 9.5V26.5M9.5 18H26.5" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" />
+        </svg>
+        <span class="cw-brand-name">CareWell</span>
+      </a>
+
+      <!-- Main Navigation -->
+      <nav class="cw-nav" id="cwNav" aria-label="Primary navigation">
+
+        <!-- Menu 1: Specialities (WIDE MEGA-MENU — Mayo + Cleveland style) -->
+        <div class="cw-nav-item is-mega">
+          <button type="button" class="cw-nav-trigger" aria-expanded="false" aria-controls="menuSpecialities">
+            Specialities
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuSpecialities">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Core Care</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#cardiology">Cardiology</a></li>
+                    <li><a href="departments.html#paediatrics">Paediatrics</a></li>
+                    <li><a href="departments.html#orthopaedics">Orthopaedics</a></li>
+                    <li><a href="departments.html#neurology">Neurology</a></li>
+                    <li><a href="departments.html#general-medicine">General Medicine</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">More Specialities</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#eye-care">Eye Care</a></li>
+                    <li><a href="departments.html#maternity">Maternity</a></li>
+                    <li><a href="departments.html#dermatology">Dermatology</a></li>
+                    <li><a href="departments.html#dental-care">Dental Care</a></li>
+                    <li><a href="departments.html" class="cw-all-link">View all 9 departments &rarr;</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card">
+                  <span class="material-symbols-outlined cw-highlight-icon" aria-hidden="true">search</span>
+                  <h3>Not sure which specialist you need?</h3>
+                  <p>Search by everyday symptoms like knee pain, fever, or migraines to find the right doctor fast.</p>
+                  <a href="doctors.html" class="cw-highlight-btn">
+                    Search by symptom
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu 2: Services (ICON DROPDOWN — Medanta style) -->
+        <div class="cw-nav-item">
+          <button type="button" class="cw-nav-trigger" aria-expanded="false" aria-controls="menuServices">
+            Services
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-dropdown" id="menuServices">
+            <div class="cw-panel cw-panel-compact">
+              <a href="services.html#packages" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">health_and_safety</span>
+                <span>
+                  <strong>Health Checkup Packages</strong>
+                  <small>Basic, family &amp; senior screenings</small>
+                </span>
+              </a>
+
+              <a href="services.html#diagnostics" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">biotech</span>
+                <span>
+                  <strong>Lab Tests &amp; Diagnostics</strong>
+                  <small>Blood tests, ECG &amp; imaging</small>
+                </span>
+              </a>
+
+              <a href="services.html#reports" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">description</span>
+                <span>
+                  <strong>Download Lab Reports</strong>
+                  <small>Quick online report lookup</small>
+                </span>
+              </a>
+
+              <a href="services.html#insurance" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                <span>
+                  <strong>Insurance &amp; Cashless Billing</strong>
+                  <small>Paperwork &amp; desk help</small>
+                </span>
+              </a>
+
+              <a href="services.html#pharmacy" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">local_pharmacy</span>
+                <span>
+                  <strong>24/7 Pharmacy &amp; Emergency</strong>
+                  <small>Round-the-clock care support</small>
+                </span>
+              </a>
+
+              <a href="services.html#visiting-hours" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                <span>
+                  <strong>Visiting Hours &amp; Patient Guide</strong>
+                  <small>Timings, lifts &amp; parking</small>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Link: Doctors -->
+        <a href="doctors.html" class="cw-nav-link">Doctors</a>
+
+        <!-- Menu 3: Health Library (MINI MEGA-MENU — Mayo style) -->
+        <div class="cw-nav-item is-mega">
+          <button type="button" class="cw-nav-trigger" aria-expanded="false" aria-controls="menuLibrary">
+            Health Library
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuLibrary">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Browse Topics</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#heart-health">Heart Health</a></li>
+                    <li><a href="health-library.html#child-care">Child Care &amp; Vaccines</a></li>
+                    <li><a href="health-library.html#bone-joint">Bone &amp; Joint Pain</a></li>
+                    <li><a href="health-library.html#fevers-diabetes">Common Fevers &amp; Diabetes</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">Quick Guides</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#conditions-az">A&ndash;Z Conditions Directory</a></li>
+                    <li><a href="health-library.html#er-vs-opd">ER vs. OPD Guide</a></li>
+                    <li><a href="health-library.html#preventive-tips">Preventive Health Tips</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card cw-highlight-article">
+                  <span class="cw-article-tag">Featured Guide</span>
+                  <h3>When should you get a routine heart check?</h3>
+                  <p>Simple signs, recommended ages, and what happens during a basic ECG visit.</p>
+                  <a href="health-library.html#heart-check-guide" class="cw-highlight-btn">
+                    Read guide
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Links: About & Contact -->
+        <a href="index.html#about" class="cw-nav-link">About</a>
+        <a href="contact.html" class="cw-nav-link">Contact</a>
+
+        <!-- Mobile-only Book button inside the drawer -->
+        <a href="contact.html#book" class="cw-book-btn cw-book-mobile">Book Appointment</a>
+      </nav>
+
+      <!-- Desktop Book Button + Mobile Hamburger -->
+      <div class="cw-header-right">
+        <a href="contact.html#book" class="cw-book-btn cw-book-desktop">Book Appointment</a>
+        <button type="button" class="cw-hamburger" id="cwHamburger" aria-label="Open menu" aria-expanded="false"
+          aria-controls="cwNav">
+          <span class="material-symbols-outlined" id="cwHamburgerIcon" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <p class="breadcrumb"><a href="index.html">Home</a> / Doctors</p>
+    <h1>Our doctors</h1>
+    <p class="banner-intro">Experienced specialists who take the time to listen. Filter by speciality to find the right
+      doctor.</p>
+  </section>
+
+  <div class="cw-doc-toolbar">
+    <label for="cwDocSearch" class="cw-sr-only">Search doctors by name, specialty, or language</label>
+    <input type="search" id="cwDocSearch" class="cw-az-search"
+      placeholder='Search doctor, specialty, or language (e.g. "Malayalam", "heart")'>
+  </div>
+
+  <section class="doctors doctors-list">
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="Cardiology">Cardiology</button>
+      <button class="filter-btn" data-filter="Paediatrics">Paediatrics</button>
+      <button class="filter-btn" data-filter="Orthopaedics">Orthopaedics</button>
+      <button class="filter-btn" data-filter="Neurology">Neurology</button>
+      <button class="filter-btn" data-filter="Eye care">Eye care</button>
+      <button class="filter-btn" data-filter="General medicine">General medicine</button>
+      <button class="filter-btn" data-filter="Maternity">Maternity</button>
+      <button class="filter-btn" data-filter="Dermatology">Dermatology</button>
+      <button class="filter-btn" data-filter="Dental care">Dental care</button>
+    </div>
+
+    <div class="doctor-grid">
+      <div class="doctor" data-speciality="Cardiology" data-id="meera">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (1).jpg" alt="Dr. Meera Nair, cardiologist">
+        </div>
+        <h3>Dr. Meera Nair</h3>
+        <p class="speciality">Cardiology</p>
+        <p class="timing">Mon to Fri, 9 am to 1 pm</p>
+        <button class="profile-btn" type="button">View profile</button>
+      </div>
+      <div class="doctor" data-speciality="Paediatrics" data-id="arjun">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (2).jpg" alt="Dr. Arjun Rao, paediatrician">
+        </div>
+        <h3>Dr. Arjun Rao</h3>
+        <p class="speciality">Paediatrics</p>
+        <p class="timing">Mon to Sat, 10 am to 4 pm</p>
+        <button class="profile-btn" type="button">View profile</button>
+      </div>
+      <div class="doctor" data-speciality="Orthopaedics" data-id="salma">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (3).jpg" alt="Dr. Salma Khan, orthopaedic surgeon">
+        </div>
+        <h3>Dr. Salma Khan</h3>
+        <p class="speciality">Orthopaedics</p>
+        <p class="timing">Tue to Sat, 11 am to 5 pm</p>
+        <button class="profile-btn" type="button">View profile</button>
+      </div>
+      <div class="doctor" data-speciality="Neurology" data-id="kiran">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (4).jpg" alt="Dr. Kiran Das, neurologist">
+        </div>
+        <h3>Dr. Kiran Das</h3>
+        <p class="speciality">Neurology</p>
+        <p class="timing">Mon, Wed, Fri, 2 pm to 6 pm</p>
+        <button class="profile-btn" type="button">View profile</button>
+      </div>
+      <div class="doctor" data-speciality="Eye care" data-id="priya">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (5).jpg" alt="Dr. Priya Menon, eye specialist">
+        </div>
+        <h3>Dr. Priya Menon</h3>
+        <p class="speciality">Eye care</p>
+        <p class="timing">Mon to Thu, 9 am to 3 pm</p>
+        <button class="profile-btn" type="button">View profile</button>
+      </div>
+      <div class="doctor" data-speciality="General medicine" data-id="rahul">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (6).jpg" alt="Dr. Rahul Verma, general physician">
+        </div>
+        <h3>Dr. Rahul Verma</h3>
+        <p class="speciality">General medicine</p>
+        <p class="timing">Every day, 8 am to 8 pm</p>
+        <button class="profile-btn" type="button">View profile</button>
+      </div>
+      <div class="doctor" data-speciality="Cardiology" data-id="meera">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (7).jpg" alt="Dr. Anita Joseph, cardiologist">
+        </div>
+        <h3>Dr. Anita Joseph</h3>
+        <p class="speciality">Cardiology</p>
+        <p class="timing">Tue, Thu, Sat, 1 pm to 5 pm</p>
+        <button class="profile-btn" type="button">View profile</button>
+      </div>
+      <div class="doctor" data-speciality="Paediatrics" data-id="arjun">
+        <div class="doctor-photo">
+          <img src="images/doctor1 (4).jpg" alt="Dr. Sameer Iqbal, paediatrician">
+        </div>
+        <h3>Dr. Sameer Iqbal</h3>
+        <p class="speciality">Paediatrics</p>
+        <p class="timing">Mon, Wed, Fri, 3 pm to 7 pm</p>
+        <button class="profile-btn" type="button">View profile</button>
+      </div>
+    </div>
+
+  </section>
+
+  <p class="cw-cond-empty is-hidden" id="cwDocEmpty" aria-live="polite">
+    No specialist matched that filter right now. Try clearing the search box, tapping <strong>All</strong>, or
+    <a href="contact.html#callback" class="cw-text-link">request a callback</a> so our desk can match you.
+  </p>
+
+  <footer class="footer">
+
+    <div class="footer-cards">
+      <a href="doctors.html" class="footer-card">
+        <span class="material-symbols-outlined">stethoscope</span>
+        <span>Find a doctor</span>
+        <span class="material-symbols-outlined arrow">arrow_forward</span>
+      </a>
+      <a href="index.html#contact" class="footer-card">
+        <span class="material-symbols-outlined">science</span>
+        <span>Book a test</span>
+        <span class="material-symbols-outlined arrow">arrow_forward</span>
+      </a>
+      <a href="index.html#contact" class="footer-card">
+        <span class="material-symbols-outlined">mail</span>
+        <span>Get free health tips</span>
+        <span class="material-symbols-outlined arrow">arrow_forward</span>
+      </a>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3 class="footer-logo">CareWell</h3>
+        <p>Trusted care for you and your family, every day of the year.</p>
+      </div>
+      <div>
+        <h4>Patients and visitors</h4>
+        <a href="index.html#contact">Book an appointment</a>
+        <a href="#">Visiting hours</a>
+        <a href="#">Insurance and billing</a>
+        <a href="#">Reports and results</a>
+      </div>
+      <div>
+        <h4>Care</h4>
+        <a href="departments.html">All departments</a>
+        <a href="doctors.html">Our doctors</a>
+        <a href="index.html#emergency">Emergency care</a>
+        <a href="#">Health packages</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>12 Lake Road, Greenfield</p>
+        <p>Emergency: (555) 010-0100</p>
+        <p>Open 24 hours, every day</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 CareWell Hospital</p>
+      <p>A fictional hospital created for a portfolio project</p>
+    </div>
+
+  </footer>
+
+  <dialog class="modal" id="doctorModal">
+    <button class="modal-close" type="button" aria-label="Close profile">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <div class="modal-body">
+      <img id="modalPhoto" src="" alt="">
+      <div class="modal-info">
+        <p class="speciality" id="modalSpec"></p>
+        <h2 id="modalName"></h2>
+        <p class="modal-role" id="modalRole"></p>
+
+        <div class="modal-facts">
+          <div><span>Experience</span><strong id="modalExp"></strong></div>
+          <div><span>Languages</span><strong id="modalLang"></strong></div>
+          <div><span>Timings</span><strong id="modalTime"></strong></div>
+        </div>
+
+        <h4>Qualifications</h4>
+        <ul id="modalQuals"></ul>
+        <h4>Areas of expertise</h4>
+        <ul id="modalExpertise"></ul>
+        <h4>Achievements</h4>
+        <ul id="modalAch"></ul>
+
+        <a href="contact.html" class="btn">Book appointment</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

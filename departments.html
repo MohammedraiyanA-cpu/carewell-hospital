@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Departments | CareWell Hospital</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Dark Teal Utility Top Bar -->
+  <div class="cw-topbar">
+    <div class="cw-topbar-inner">
+      <div class="cw-topbar-group">
+        <a href="tel:108" class="cw-topbar-link cw-emergency">
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          Emergency: 108
+        </a>
+        <a href="tel:+914310000000" class="cw-topbar-link cw-hide-xs">
+          Helpdesk: +91 431 000 0000
+        </a>
+      </div>
+
+      <div class="cw-topbar-group">
+        <span class="cw-topbar-text cw-hide-xs">Open 24 hours, every day</span>
+        <a href="contact.html#map" class="cw-topbar-link cw-hide-sm">
+          <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+          Directions
+        </a>
+        <a href="contact.html#callback" class="cw-topbar-link cw-topbar-callback">
+          <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+          Request Call Back
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Sticky Main Header With Mega-Menus & Icon Dropdown -->
+  <header class="cw-header" id="cwHeader">
+    <div class="cw-header-inner">
+
+      <!-- Brand Logo (matches your existing CareWell mark) -->
+      <a href="index.html" class="cw-brand" aria-label="CareWell Hospital home">
+        <svg class="cw-brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#0d5c63"/>
+          <path d="M18 9.5V26.5M9.5 18H26.5" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
+        </svg>
+        <span class="cw-brand-name">CareWell</span>
+      </a>
+
+      <!-- Main Navigation -->
+      <nav class="cw-nav" id="cwNav" aria-label="Primary navigation">
+
+        <!-- Menu 1: Specialities (WIDE MEGA-MENU — Mayo + Cleveland style) -->
+        <div class="cw-nav-item is-mega">
+          <button
+            type="button"
+            class="cw-nav-trigger"
+            aria-expanded="false"
+            aria-controls="menuSpecialities"
+          >
+            Specialities
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuSpecialities">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Core Care</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#cardiology">Cardiology</a></li>
+                    <li><a href="departments.html#paediatrics">Paediatrics</a></li>
+                    <li><a href="departments.html#orthopaedics">Orthopaedics</a></li>
+                    <li><a href="departments.html#neurology">Neurology</a></li>
+                    <li><a href="departments.html#general-medicine">General Medicine</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">More Specialities</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#eye-care">Eye Care</a></li>
+                    <li><a href="departments.html#maternity">Maternity</a></li>
+                    <li><a href="departments.html#dermatology">Dermatology</a></li>
+                    <li><a href="departments.html#dental-care">Dental Care</a></li>
+                    <li><a href="departments.html" class="cw-all-link">View all 9 departments &rarr;</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card">
+                  <span class="material-symbols-outlined cw-highlight-icon" aria-hidden="true">search</span>
+                  <h3>Not sure which specialist you need?</h3>
+                  <p>Search by everyday symptoms like knee pain, fever, or migraines to find the right doctor fast.</p>
+                  <a href="doctors.html" class="cw-highlight-btn">
+                    Search by symptom
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu 2: Services (ICON DROPDOWN — Medanta style) -->
+        <div class="cw-nav-item">
+          <button
+            type="button"
+            class="cw-nav-trigger"
+            aria-expanded="false"
+            aria-controls="menuServices"
+          >
+            Services
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-dropdown" id="menuServices">
+            <div class="cw-panel cw-panel-compact">
+              <a href="services.html#packages" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">health_and_safety</span>
+                <span>
+                  <strong>Health Checkup Packages</strong>
+                  <small>Basic, family &amp; senior screenings</small>
+                </span>
+              </a>
+
+              <a href="services.html#diagnostics" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">biotech</span>
+                <span>
+                  <strong>Lab Tests &amp; Diagnostics</strong>
+                  <small>Blood tests, ECG &amp; imaging</small>
+                </span>
+              </a>
+
+              <a href="services.html#reports" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">description</span>
+                <span>
+                  <strong>Download Lab Reports</strong>
+                  <small>Quick online report lookup</small>
+                </span>
+              </a>
+
+              <a href="services.html#insurance" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                <span>
+                  <strong>Insurance &amp; Cashless Billing</strong>
+                  <small>Paperwork &amp; desk help</small>
+                </span>
+              </a>
+
+              <a href="services.html#pharmacy" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">local_pharmacy</span>
+                <span>
+                  <strong>24/7 Pharmacy &amp; Emergency</strong>
+                  <small>Round-the-clock care support</small>
+                </span>
+              </a>
+
+              <a href="services.html#visiting-hours" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                <span>
+                  <strong>Visiting Hours &amp; Patient Guide</strong>
+                  <small>Timings, lifts &amp; parking</small>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Link: Doctors -->
+        <a href="doctors.html" class="cw-nav-link">Doctors</a>
+
+        <!-- Menu 3: Health Library (MINI MEGA-MENU — Mayo style) -->
+        <div class="cw-nav-item is-mega">
+          <button
+            type="button"
+            class="cw-nav-trigger"
+            aria-expanded="false"
+            aria-controls="menuLibrary"
+          >
+            Health Library
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuLibrary">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Browse Topics</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#heart-health">Heart Health</a></li>
+                    <li><a href="health-library.html#child-care">Child Care &amp; Vaccines</a></li>
+                    <li><a href="health-library.html#bone-joint">Bone &amp; Joint Pain</a></li>
+                    <li><a href="health-library.html#fevers-diabetes">Common Fevers &amp; Diabetes</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">Quick Guides</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#conditions-az">A&ndash;Z Conditions Directory</a></li>
+                    <li><a href="health-library.html#er-vs-opd">ER vs. OPD Guide</a></li>
+                    <li><a href="health-library.html#preventive-tips">Preventive Health Tips</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card cw-highlight-article">
+                  <span class="cw-article-tag">Featured Guide</span>
+                  <h3>When should you get a routine heart check?</h3>
+                  <p>Simple signs, recommended ages, and what happens during a basic ECG visit.</p>
+                  <a href="health-library.html#heart-check-guide" class="cw-highlight-btn">
+                    Read guide
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Links: About & Contact -->
+        <a href="index.html#about" class="cw-nav-link">About</a>
+        <a href="contact.html" class="cw-nav-link">Contact</a>
+
+        <!-- Mobile-only Book button inside the drawer -->
+        <a href="contact.html#book" class="cw-book-btn cw-book-mobile">Book Appointment</a>
+      </nav>
+
+      <!-- Desktop Book Button + Mobile Hamburger -->
+      <div class="cw-header-right">
+        <a href="contact.html#book" class="cw-book-btn cw-book-desktop">Book Appointment</a>
+        <button
+          type="button"
+          class="cw-hamburger"
+          id="cwHamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="cwNav"
+        >
+          <span class="material-symbols-outlined" id="cwHamburgerIcon" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="cw-page">
+
+    <!-- Page Intro (matches your existing departments header) -->
+    <section class="cw-page-hero">
+      <div class="cw-wrap">
+        <nav class="cw-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Departments</span>
+        </nav>
+
+        <h1>Our departments</h1>
+        <p class="cw-page-lead">
+          Specialist care under one roof. Click any department below to expand common treatments, key doctors, and booking shortcuts.
+        </p>
+      </div>
+    </section>
+
+    <!-- 1. All 9 Departments Grid + Expandable Drawer -->
+    <section class="cw-section" id="all-departments">
+      <div class="cw-wrap">
+
+        <div class="cw-dept-grid" id="cwDeptGrid">
+          <button type="button" class="cw-dept-card" id="cardiology" data-dept="cardiology" aria-expanded="false" aria-controls="cwDeptDrawerWrap">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">cardiology</span>
+            <h2>Cardiology</h2>
+            <p>Heart checks, ECG, echo tests and long-term care for heart conditions.</p>
+            <span class="cw-dept-toggle">
+              Show treatments
+              <span class="material-symbols-outlined cw-dept-arrow" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+
+          <button type="button" class="cw-dept-card" id="paediatrics" data-dept="paediatrics" aria-expanded="false" aria-controls="cwDeptDrawerWrap">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">child_care</span>
+            <h2>Paediatrics</h2>
+            <p>Gentle care for babies, children and teenagers, including vaccinations.</p>
+            <span class="cw-dept-toggle">
+              Show treatments
+              <span class="material-symbols-outlined cw-dept-arrow" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+
+          <button type="button" class="cw-dept-card" id="orthopaedics" data-dept="orthopaedics" aria-expanded="false" aria-controls="cwDeptDrawerWrap">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">orthopedics</span>
+            <h2>Orthopaedics</h2>
+            <p>Treatment for bones, joints, fractures and sports injuries.</p>
+            <span class="cw-dept-toggle">
+              Show treatments
+              <span class="material-symbols-outlined cw-dept-arrow" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+
+          <button type="button" class="cw-dept-card" id="neurology" data-dept="neurology" aria-expanded="false" aria-controls="cwDeptDrawerWrap">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">neurology</span>
+            <h2>Neurology</h2>
+            <p>Care for the brain, nerves and spine, from headaches to stroke recovery.</p>
+            <span class="cw-dept-toggle">
+              Show treatments
+              <span class="material-symbols-outlined cw-dept-arrow" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+
+          <button type="button" class="cw-dept-card" id="eye-care" data-dept="eye-care" aria-expanded="false" aria-controls="cwDeptDrawerWrap">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">visibility</span>
+            <h2>Eye care</h2>
+            <p>Vision tests, cataract treatment and surgery.</p>
+            <span class="cw-dept-toggle">
+              Show treatments
+              <span class="material-symbols-outlined cw-dept-arrow" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+
+          <button type="button" class="cw-dept-card" id="general-medicine" data-dept="general-medicine" aria-expanded="false" aria-controls="cwDeptDrawerWrap">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">stethoscope</span>
+            <h2>General medicine</h2>
+            <p>Everyday health, check-ups and first point of contact for new patients.</p>
+            <span class="cw-dept-toggle">
+              Show treatments
+              <span class="material-symbols-outlined cw-dept-arrow" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+
+          <button type="button" class="cw-dept-card" id="maternity" data-dept="maternity" aria-expanded="false" aria-controls="cwDeptDrawerWrap">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">pregnant_woman</span>
+            <h2>Maternity</h2>
+            <p>Antenatal care, delivery and support for mothers and newborns.</p>
+            <span class="cw-dept-toggle">
+              Show treatments
+              <span class="material-symbols-outlined cw-dept-arrow" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+
+          <button type="button" class="cw-dept-card" id="dermatology" data-dept="dermatology" aria-expanded="false" aria-controls="cwDeptDrawerWrap">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">dermatology</span>
+            <h2>Dermatology</h2>
+            <p>Skin, hair and nail conditions, treated by specialists.</p>
+            <span class="cw-dept-toggle">
+              Show treatments
+              <span class="material-symbols-outlined cw-dept-arrow" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+
+          <button type="button" class="cw-dept-card" id="dental-care" data-dept="dental-care" aria-expanded="false" aria-controls="cwDeptDrawerWrap">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">dentistry</span>
+            <h2>Dental care</h2>
+            <p>Check-ups, cleaning, fillings and dental surgery.</p>
+            <span class="cw-dept-toggle">
+              Show treatments
+              <span class="material-symbols-outlined cw-dept-arrow" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Single Reusable Smooth Drawer (Cleveland Clinic progressive disclosure) -->
+        <div class="cw-dept-drawer-wrap" id="cwDeptDrawerWrap" aria-live="polite">
+          <div class="cw-dept-drawer-inner">
+            <div class="cw-dept-drawer-card">
+              <div class="cw-dept-drawer-head">
+                <div>
+                  <span class="cw-eyebrow" id="cwDeptTag">Department</span>
+                  <h2 id="cwDeptTitle">Department Name</h2>
+                </div>
+                <button type="button" class="cw-dept-close" id="cwDeptClose" aria-label="Close department details">&times;</button>
+              </div>
+
+              <div class="cw-dept-drawer-body">
+                <div>
+                  <p class="cw-body-text" id="cwDeptDesc"></p>
+                  <h3 class="cw-dept-sub">Common conditions &amp; services</h3>
+                  <ul class="cw-check-list cw-dept-list" id="cwDeptList"></ul>
+                </div>
+
+                <aside class="cw-dept-cta">
+                  <span class="cw-dept-meta-label">Specialist Lead</span>
+                  <strong id="cwDeptDoc"></strong>
+                  <span class="cw-dept-hours" id="cwDeptHours"></span>
+                  <a href="contact.html#book" class="cw-btn cw-btn-solid cw-btn-full">Book Appointment</a>
+                  <a href="doctors.html" class="cw-text-link cw-dept-doc-link">Browse all doctors &rarr;</a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. "Not sure which department you need?" Banner (updated from 555 to consistent demo phone) -->
+        <div class="cw-help-banner">
+          <h2>Not sure which department you need?</h2>
+          <p>Our helpdesk can guide you to the right specialist, any time of day.</p>
+          <div class="cw-help-actions">
+            <a href="tel:+914310000000" class="cw-btn cw-btn-white">Call +91 431 000 0000</a>
+            <a href="contact.html#callback" class="cw-btn cw-btn-ghost">Request Call Back</a>
+          </div>
+        </div>
+
+        <!-- 3. Quick Action Strip (all 3 links now point to real pages!) -->
+        <div class="cw-quick-strip">
+          <a href="doctors.html" class="cw-quick-tile">
+            <span class="material-symbols-outlined" aria-hidden="true">person_search</span>
+            <span>Find a doctor</span>
+            <span class="material-symbols-outlined cw-quick-arrow" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="services.html#diagnostics" class="cw-quick-tile">
+            <span class="material-symbols-outlined" aria-hidden="true">biotech</span>
+            <span>Book a test</span>
+            <span class="material-symbols-outlined cw-quick-arrow" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="health-library.html" class="cw-quick-tile">
+            <span class="material-symbols-outlined" aria-hidden="true">menu_book</span>
+            <span>Get free health tips</span>
+            <span class="material-symbols-outlined cw-quick-arrow" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+
+  <div class="footer-cards">
+    <a href="doctors.html" class="footer-card">
+      <span class="material-symbols-outlined">stethoscope</span>
+      <span>Find a doctor</span>
+      <span class="material-symbols-outlined arrow">arrow_forward</span>
+    </a>
+    <a href="index.html#contact" class="footer-card">
+      <span class="material-symbols-outlined">science</span>
+      <span>Book a test</span>
+      <span class="material-symbols-outlined arrow">arrow_forward</span>
+    </a>
+    <a href="index.html#contact" class="footer-card">
+      <span class="material-symbols-outlined">mail</span>
+      <span>Get free health tips</span>
+      <span class="material-symbols-outlined arrow">arrow_forward</span>
+    </a>
+  </div>
+
+  <div class="footer-links">
+    <div>
+      <h3 class="footer-logo">CareWell</h3>
+      <p>Trusted care for you and your family, every day of the year.</p>
+    </div>
+    <div>
+      <h4>Patients and visitors</h4>
+      <a href="index.html#contact">Book an appointment</a>
+      <a href="#">Visiting hours</a>
+      <a href="#">Insurance and billing</a>
+      <a href="#">Reports and results</a>
+    </div>
+    <div>
+      <h4>Care</h4>
+      <a href="departments.html">All departments</a>
+      <a href="doctors.html">Our doctors</a>
+      <a href="#">Emergency care</a>
+      <a href="#">Health packages</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>12 Lake Road, Greenfield</p>
+      <p>Emergency: (555) 010-0100</p>
+      <p>Open 24 hours, every day</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 CareWell Hospital</p>
+    <p>A fictional hospital created for a portfolio project</p>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

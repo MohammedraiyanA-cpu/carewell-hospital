@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Appointments | CareWell Hospital</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Dark Teal Utility Top Bar -->
+  <div class="cw-topbar">
+    <div class="cw-topbar-inner">
+      <div class="cw-topbar-group">
+        <a href="tel:108" class="cw-topbar-link cw-emergency">
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          Emergency: 108
+        </a>
+        <a href="tel:+914310000000" class="cw-topbar-link cw-hide-xs">
+          Helpdesk: +91 431 000 0000
+        </a>
+      </div>
+
+      <div class="cw-topbar-group">
+        <span class="cw-topbar-text cw-hide-xs">Open 24 hours, every day</span>
+        <a href="contact.html#map" class="cw-topbar-link cw-hide-sm">
+          <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+          Directions
+        </a>
+        <a href="contact.html#callback" class="cw-topbar-link cw-topbar-callback">
+          <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+          Request Call Back
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Sticky Main Header With Mega-Menus & Icon Dropdown -->
+  <header class="cw-header" id="cwHeader">
+    <div class="cw-header-inner">
+
+      <!-- Brand Logo (matches your existing CareWell mark) -->
+      <a href="index.html" class="cw-brand" aria-label="CareWell Hospital home">
+        <svg class="cw-brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#0d5c63"/>
+          <path d="M18 9.5V26.5M9.5 18H26.5" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
+        </svg>
+        <span class="cw-brand-name">CareWell</span>
+      </a>
+
+      <!-- Main Navigation -->
+      <nav class="cw-nav" id="cwNav" aria-label="Primary navigation">
+
+        <!-- Menu 1: Specialities (WIDE MEGA-MENU — Mayo + Cleveland style) -->
+        <div class="cw-nav-item is-mega">
+          <button
+            type="button"
+            class="cw-nav-trigger"
+            aria-expanded="false"
+            aria-controls="menuSpecialities"
+          >
+            Specialities
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuSpecialities">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Core Care</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#cardiology">Cardiology</a></li>
+                    <li><a href="departments.html#paediatrics">Paediatrics</a></li>
+                    <li><a href="departments.html#orthopaedics">Orthopaedics</a></li>
+                    <li><a href="departments.html#neurology">Neurology</a></li>
+                    <li><a href="departments.html#general-medicine">General Medicine</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">More Specialities</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#eye-care">Eye Care</a></li>
+                    <li><a href="departments.html#maternity">Maternity</a></li>
+                    <li><a href="departments.html#dermatology">Dermatology</a></li>
+                    <li><a href="departments.html#dental-care">Dental Care</a></li>
+                    <li><a href="departments.html" class="cw-all-link">View all 9 departments &rarr;</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card">
+                  <span class="material-symbols-outlined cw-highlight-icon" aria-hidden="true">search</span>
+                  <h3>Not sure which specialist you need?</h3>
+                  <p>Search by everyday symptoms like knee pain, fever, or migraines to find the right doctor fast.</p>
+                  <a href="doctors.html" class="cw-highlight-btn">
+                    Search by symptom
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu 2: Services (ICON DROPDOWN — Medanta style) -->
+        <div class="cw-nav-item">
+          <button
+            type="button"
+            class="cw-nav-trigger"
+            aria-expanded="false"
+            aria-controls="menuServices"
+          >
+            Services
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-dropdown" id="menuServices">
+            <div class="cw-panel cw-panel-compact">
+              <a href="services.html#packages" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">health_and_safety</span>
+                <span>
+                  <strong>Health Checkup Packages</strong>
+                  <small>Basic, family &amp; senior screenings</small>
+                </span>
+              </a>
+
+              <a href="services.html#diagnostics" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">biotech</span>
+                <span>
+                  <strong>Lab Tests &amp; Diagnostics</strong>
+                  <small>Blood tests, ECG &amp; imaging</small>
+                </span>
+              </a>
+
+              <a href="services.html#reports" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">description</span>
+                <span>
+                  <strong>Download Lab Reports</strong>
+                  <small>Quick online report lookup</small>
+                </span>
+              </a>
+
+              <a href="services.html#insurance" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                <span>
+                  <strong>Insurance &amp; Cashless Billing</strong>
+                  <small>Paperwork &amp; desk help</small>
+                </span>
+              </a>
+
+              <a href="services.html#pharmacy" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">local_pharmacy</span>
+                <span>
+                  <strong>24/7 Pharmacy &amp; Emergency</strong>
+                  <small>Round-the-clock care support</small>
+                </span>
+              </a>
+
+              <a href="services.html#visiting-hours" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                <span>
+                  <strong>Visiting Hours &amp; Patient Guide</strong>
+                  <small>Timings, lifts &amp; parking</small>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Link: Doctors -->
+        <a href="doctors.html" class="cw-nav-link">Doctors</a>
+
+        <!-- Menu 3: Health Library (MINI MEGA-MENU — Mayo style) -->
+        <div class="cw-nav-item is-mega">
+          <button
+            type="button"
+            class="cw-nav-trigger"
+            aria-expanded="false"
+            aria-controls="menuLibrary"
+          >
+            Health Library
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuLibrary">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Browse Topics</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#heart-health">Heart Health</a></li>
+                    <li><a href="health-library.html#child-care">Child Care &amp; Vaccines</a></li>
+                    <li><a href="health-library.html#bone-joint">Bone &amp; Joint Pain</a></li>
+                    <li><a href="health-library.html#fevers-diabetes">Common Fevers &amp; Diabetes</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">Quick Guides</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#conditions-az">A&ndash;Z Conditions Directory</a></li>
+                    <li><a href="health-library.html#er-vs-opd">ER vs. OPD Guide</a></li>
+                    <li><a href="health-library.html#preventive-tips">Preventive Health Tips</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card cw-highlight-article">
+                  <span class="cw-article-tag">Featured Guide</span>
+                  <h3>When should you get a routine heart check?</h3>
+                  <p>Simple signs, recommended ages, and what happens during a basic ECG visit.</p>
+                  <a href="health-library.html#heart-check-guide" class="cw-highlight-btn">
+                    Read guide
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Links: About & Contact -->
+        <a href="index.html#about" class="cw-nav-link">About</a>
+        <a href="contact.html" class="cw-nav-link">Contact</a>
+
+        <!-- Mobile-only Book button inside the drawer -->
+        <a href="contact.html#book" class="cw-book-btn cw-book-mobile">Book Appointment</a>
+      </nav>
+
+      <!-- Desktop Book Button + Mobile Hamburger -->
+      <div class="cw-header-right">
+        <a href="contact.html#book" class="cw-book-btn cw-book-desktop">Book Appointment</a>
+        <button
+          type="button"
+          class="cw-hamburger"
+          id="cwHamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="cwNav"
+        >
+          <span class="material-symbols-outlined" id="cwHamburgerIcon" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="cw-page">
+
+    <!-- Page Intro -->
+    <section class="cw-page-hero">
+      <div class="cw-wrap">
+        <nav class="cw-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Contact &amp; Booking</span>
+        </nav>
+
+        <h1>Contact &amp; Appointments</h1>
+        <p class="cw-page-lead">
+          Book a planned OPD visit in two quick steps, leave your number for a desk callback, or check timings and directions before you arrive.
+        </p>
+
+        <div class="cw-jump-pills" aria-label="Jump to contact section">
+          <a href="#book">Book Appointment</a>
+          <a href="#callback">Request Call Back</a>
+          <a href="#map">Address &amp; Map</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Booking & Callback Card (#book and #callback) -->
+    <section class="cw-section" id="book">
+      <div class="cw-wrap">
+        <div class="cw-contact-grid">
+
+          <!-- Left Column: Tabbed Booking / Callback Card -->
+          <div class="cw-book-card" id="callback">
+            <div class="cw-book-tabs" role="tablist" aria-label="Choose booking method">
+              <button
+                type="button"
+                class="cw-book-tab is-active"
+                data-mode="appt"
+                role="tab"
+                aria-selected="true"
+                aria-controls="cwApptForm"
+              >
+                Book Appointment
+              </button>
+              <button
+                type="button"
+                class="cw-book-tab"
+                data-mode="callback"
+                role="tab"
+                aria-selected="false"
+                aria-controls="cwCbForm"
+              >
+                Request Call Back
+              </button>
+            </div>
+
+            <!-- Panel A: 2-Step Appointment Wizard (Mayo Clinic pattern) -->
+            <form id="cwApptForm" class="cw-book-panel" novalidate>
+              <div class="cw-stepper" aria-label="Booking progress">
+                <span class="cw-step-pill is-active" id="cwStepDot1">1. Visit Details</span>
+                <span class="cw-step-line" aria-hidden="true"></span>
+                <span class="cw-step-pill" id="cwStepDot2">2. Patient Info</span>
+              </div>
+
+              <!-- Step 1: Patient Type, Department & Doctor -->
+              <div id="cwWizardStep1" class="cw-wizard-step">
+                <div class="cw-field-group">
+                  <span class="cw-field-label">Are you a new or returning patient?</span>
+                  <div class="cw-radio-row">
+                    <label class="cw-radio-card">
+                      <input type="radio" name="cwPatientType" value="New patient" checked>
+                      <span>New patient</span>
+                    </label>
+                    <label class="cw-radio-card">
+                      <input type="radio" name="cwPatientType" value="Returning patient">
+                      <span>Returning patient</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="cw-field-row">
+                  <div class="cw-field-group">
+                    <label for="cwApptDept">Department</label>
+                    <select id="cwApptDept">
+                      <option value="Cardiology">Cardiology</option>
+                      <option value="Paediatrics">Paediatrics</option>
+                      <option value="Orthopaedics">Orthopaedics</option>
+                      <option value="Neurology">Neurology</option>
+                      <option value="Eye Care">Eye Care</option>
+                      <option value="General Medicine" selected>General Medicine</option>
+                      <option value="Maternity">Maternity</option>
+                      <option value="Dermatology">Dermatology</option>
+                      <option value="Dental Care">Dental Care</option>
+                    </select>
+                  </div>
+
+                  <div class="cw-field-group">
+                    <label for="cwApptDoctor">Preferred Doctor (optional)</label>
+                    <select id="cwApptDoctor">
+                      <option value="First available specialist">First available specialist</option>
+                      <option value="Dr. Meera Nair">Dr. Meera Nair (Cardiology)</option>
+                      <option value="Dr. Arjun Rao">Dr. Arjun Rao (Paediatrics)</option>
+                      <option value="Dr. Salma Khan">Dr. Salma Khan (Orthopaedics)</option>
+                      <option value="Dr. Kiran Das">Dr. Kiran Das (Neurology)</option>
+                      <!-- Add your remaining doctors from doctors.html here later -->
+                    </select>
+                  </div>
+                </div>
+
+                <button type="button" class="cw-btn cw-btn-solid cw-btn-full" id="cwNextStepBtn">
+                  Continue to Step 2 &rarr;
+                </button>
+              </div>
+
+              <!-- Step 2: Date, Time Slot, Name & Phone -->
+              <div id="cwWizardStep2" class="cw-wizard-step is-hidden">
+                <div class="cw-field-row">
+                  <div class="cw-field-group">
+                    <label for="cwApptDate">Preferred Date</label>
+                    <input type="date" id="cwApptDate">
+                  </div>
+
+                  <div class="cw-field-group">
+                    <label for="cwApptSlot">Preferred Time</label>
+                    <select id="cwApptSlot">
+                      <option value="Morning (9 AM – 12 PM)">Morning (9 AM &ndash; 12 PM)</option>
+                      <option value="Afternoon (12 PM – 4 PM)">Afternoon (12 PM &ndash; 4 PM)</option>
+                      <option value="Evening (4 PM – 8 PM)">Evening (4 PM &ndash; 8 PM)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="cw-field-row">
+                  <div class="cw-field-group">
+                    <label for="cwApptName">Patient Full Name</label>
+                    <input type="text" id="cwApptName" placeholder="Enter patient name">
+                  </div>
+
+                  <div class="cw-field-group">
+                    <label for="cwApptPhone">Phone Number</label>
+                    <input type="tel" id="cwApptPhone" placeholder="e.g. +91 98765 43210">
+                  </div>
+                </div>
+
+                <div class="cw-field-group">
+                  <label for="cwApptNote">Brief Concern (optional)</label>
+                  <textarea id="cwApptNote" rows="2" placeholder="Ex: knee stiffness for two weeks, or routine checkup"></textarea>
+                </div>
+
+                <p class="cw-form-err is-hidden" id="cwApptErr" aria-live="polite"></p>
+
+                <div class="cw-wizard-actions">
+                  <button type="button" class="cw-btn cw-btn-outline" id="cwPrevStepBtn">&larr; Back</button>
+                  <button type="submit" class="cw-btn cw-btn-solid">Confirm Demo Request</button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Panel B: Fast Request Call Back Form (Medanta pattern) -->
+            <form id="cwCbForm" class="cw-book-panel is-hidden" novalidate>
+              <p class="cw-cb-intro">
+                Prefer speaking with our desk first? Leave your number and our team calls you back during OPD hours.
+              </p>
+
+              <div class="cw-field-row">
+                <div class="cw-field-group">
+                  <label for="cwCbName">Your Name</label>
+                  <input type="text" id="cwCbName" placeholder="Enter your name">
+                </div>
+
+                <div class="cw-field-group">
+                  <label for="cwCbPhone">Phone Number</label>
+                  <input type="tel" id="cwCbPhone" placeholder="e.g. +91 98765 43210">
+                </div>
+              </div>
+
+              <div class="cw-field-group">
+                <label for="cwCbTime">Best Time to Call</label>
+                <select id="cwCbTime">
+                  <option value="Morning (9 AM – 12 PM)">Morning (9 AM &ndash; 12 PM)</option>
+                  <option value="Afternoon (12 PM – 4 PM)">Afternoon (12 PM &ndash; 4 PM)</option>
+                  <option value="Evening (4 PM – 8 PM)">Evening (4 PM &ndash; 8 PM)</option>
+                </select>
+              </div>
+
+              <div class="cw-field-group">
+                <label for="cwCbTopic">What is this about? (optional)</label>
+                <input type="text" id="cwCbTopic" placeholder="e.g. lab package pricing, insurance, or doctor timing">
+              </div>
+
+              <p class="cw-form-err is-hidden" id="cwCbErr" aria-live="polite"></p>
+
+              <button type="submit" class="cw-btn cw-btn-solid cw-btn-full">Request Call Back</button>
+            </form>
+
+            <!-- Shared Confirmation Card -->
+            <div class="cw-book-success is-hidden" id="cwBookSuccess" aria-live="polite">
+              <div class="cw-success-icon" aria-hidden="true">&#10003;</div>
+              <h2>Request received (demo preview)</h2>
+              <p id="cwSuccessSummary"></p>
+              <button type="button" class="cw-btn cw-btn-outline" id="cwResetBookBtn">
+                Start Another Request
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Urgent Reminder & Direct Phone Details -->
+          <aside class="cw-contact-aside">
+            <div class="cw-urgent-card">
+              <span class="material-symbols-outlined cw-card-icon cw-icon-red" aria-hidden="true">emergency</span>
+              <h2>Medical emergency?</h2>
+              <p>Do not wait for an online form reply. Call ambulance dispatch or visit our 24/7 Emergency entrance directly.</p>
+              <a href="tel:108" class="cw-btn cw-btn-red cw-btn-full">Call Emergency: 108</a>
+            </div>
+
+            <div class="cw-info-panel">
+              <h3>Direct Desk Details</h3>
+              <dl class="cw-contact-dl">
+                <div>
+                  <dt>Helpdesk (Demo)</dt>
+                  <dd><a href="tel:+914310000000">+91 431 000 0000</a></dd>
+                </div>
+                <div>
+                  <dt>Email (Demo)</dt>
+                  <dd><a href="mailto:care@carewell-demo.in">care@carewell-demo.in</a></dd>
+                </div>
+                <div>
+                  <dt>OPD Timings</dt>
+                  <dd>Mon&ndash;Sat &middot; 8:00 AM &ndash; 8:00 PM</dd>
+                </div>
+                <div>
+                  <dt>Emergency &amp; Pharmacy</dt>
+                  <dd>Open 24 hours, every day</dd>
+                </div>
+              </dl>
+              <a href="services.html#visiting-hours" class="cw-text-link">See visiting hours &amp; parking &rarr;</a>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Location & Map (#map — replaces old Westminster London map!) -->
+    <section class="cw-section cw-section-alt" id="map">
+      <div class="cw-wrap cw-map-grid">
+        <div>
+          <p class="cw-eyebrow">Directions</p>
+          <h2>Find CareWell Hospital</h2>
+          <p class="cw-body-text">
+            Portfolio demo address set consistently in Tiruchirappalli&mdash;swap in your client&rsquo;s exact street address and Google Maps pin before publishing live.
+          </p>
+
+          <dl class="cw-contact-dl">
+            <div>
+              <dt>Address</dt>
+              <dd>Main Road, Tiruchirappalli, Tamil Nadu 620001 (Demo Location)</dd>
+            </div>
+            <div>
+              <dt>Access &amp; Drop-Off</dt>
+              <dd>Wheelchair ramp at main entrance, lifts on every floor, and separate Emergency bay.</dd>
+            </div>
+          </dl>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Tiruchirappalli+Tamil+Nadu"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cw-btn cw-btn-outline cw-map-btn"
+          >
+            Open in Google Maps &rarr;
+          </a>
+        </div>
+
+        <div class="cw-map-frame">
+          <iframe
+            title="Map of Tiruchirappalli, Tamil Nadu"
+            src="https://maps.google.com/maps?q=Tiruchirappalli+Tamil+Nadu&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-cards">
+      <a href="doctors.html" class="footer-card">
+        <span class="material-symbols-outlined">stethoscope</span>
+        <span>Find a doctor</span>
+        <span class="material-symbols-outlined arrow">arrow_forward</span>
+      </a>
+      <a href="contact.html" class="footer-card">
+        <span class="material-symbols-outlined">science</span>
+        <span>Book a test</span>
+        <span class="material-symbols-outlined arrow">arrow_forward</span>
+      </a>
+      <a href="contact.html" class="footer-card">
+        <span class="material-symbols-outlined">mail</span>
+        <span>Get free health tips</span>
+        <span class="material-symbols-outlined arrow">arrow_forward</span>
+      </a>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3 class="footer-logo">CareWell</h3>
+        <p>Trusted care for you and your family, every day of the year.</p>
+      </div>
+      <div>
+        <h4>Patients and visitors</h4>
+        <a href="contact.html">Book an appointment</a>
+        <a href="contact.html">Visiting hours</a>
+        <a href="contact.html">Insurance and billing</a>
+        <a href="contact.html">Reports and results</a>
+      </div>
+      <div>
+        <h4>Care</h4>
+        <a href="departments.html">All departments</a>
+        <a href="doctors.html">Our doctors</a>
+        <a href="contact.html">Emergency care</a>
+        <a href="departments.html">Health packages</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>12 Lake Road, Greenfield</p>
+        <p>Emergency: (555) 010-0100</p>
+        <p>Open 24 hours, every day</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 CareWell Hospital</p>
+      <p>A fictional hospital created for a portfolio project</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

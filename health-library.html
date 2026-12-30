@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CareWell Hospital Health Library — browse everyday conditions A to Z, ER vs. OPD guidance, and plain-language health guides.">
+  <title>Health Library — CareWell Hospital</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Shared Phase 2 Top Bar -->
+  <div class="cw-topbar">
+    <div class="cw-topbar-inner">
+      <div class="cw-topbar-group">
+        <a href="tel:108" class="cw-topbar-link cw-emergency">
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          Emergency: 108
+        </a>
+        <a href="tel:+914310000000" class="cw-topbar-link cw-hide-xs">
+          Helpdesk: +91 431 000 0000
+        </a>
+      </div>
+
+      <div class="cw-topbar-group">
+        <span class="cw-topbar-text cw-hide-xs">Open 24 hours, every day</span>
+        <a href="contact.html#map" class="cw-topbar-link cw-hide-sm">
+          <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+          Directions
+        </a>
+        <a href="contact.html#callback" class="cw-topbar-link cw-topbar-callback">
+          <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+          Request Call Back
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Phase 2 Header -->
+  <header class="cw-header" id="cwHeader">
+    <div class="cw-header-inner">
+
+      <a href="index.html" class="cw-brand" aria-label="CareWell Hospital home">
+        <svg class="cw-brand-mark" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#0d5c63"/>
+          <path d="M18 9.5V26.5M9.5 18H26.5" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
+        </svg>
+        <span class="cw-brand-name">CareWell</span>
+      </a>
+
+      <nav class="cw-nav" id="cwNav" aria-label="Primary navigation">
+
+        <!-- Menu 1: Specialities -->
+        <div class="cw-nav-item is-mega">
+          <button type="button" class="cw-nav-trigger" aria-expanded="false" aria-controls="menuSpecialities">
+            Specialities
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuSpecialities">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Core Care</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#cardiology">Cardiology</a></li>
+                    <li><a href="departments.html#paediatrics">Paediatrics</a></li>
+                    <li><a href="departments.html#orthopaedics">Orthopaedics</a></li>
+                    <li><a href="departments.html#neurology">Neurology</a></li>
+                    <li><a href="departments.html#general-medicine">General Medicine</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">More Specialities</p>
+                  <ul class="cw-text-list">
+                    <li><a href="departments.html#eye-care">Eye Care</a></li>
+                    <li><a href="departments.html#maternity">Maternity</a></li>
+                    <li><a href="departments.html#dermatology">Dermatology</a></li>
+                    <li><a href="departments.html#dental-care">Dental Care</a></li>
+                    <li><a href="departments.html" class="cw-all-link">View all 9 departments &rarr;</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card">
+                  <span class="material-symbols-outlined cw-highlight-icon" aria-hidden="true">search</span>
+                  <h3>Not sure which specialist you need?</h3>
+                  <p>Search by everyday symptoms like knee pain, fever, or migraines to find the right doctor fast.</p>
+                  <a href="doctors.html" class="cw-highlight-btn">
+                    Search by symptom
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu 2: Services -->
+        <div class="cw-nav-item">
+          <button type="button" class="cw-nav-trigger" aria-expanded="false" aria-controls="menuServices">
+            Services
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-dropdown" id="menuServices">
+            <div class="cw-panel cw-panel-compact">
+              <a href="services.html#packages" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">health_and_safety</span>
+                <span>
+                  <strong>Health Checkup Packages</strong>
+                  <small>Basic, family &amp; senior screenings</small>
+                </span>
+              </a>
+
+              <a href="services.html#diagnostics" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">biotech</span>
+                <span>
+                  <strong>Lab Tests &amp; Diagnostics</strong>
+                  <small>Blood tests, ECG &amp; imaging</small>
+                </span>
+              </a>
+
+              <a href="services.html#reports" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">description</span>
+                <span>
+                  <strong>Download Lab Reports</strong>
+                  <small>Quick online report lookup</small>
+                </span>
+              </a>
+
+              <a href="services.html#insurance" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                <span>
+                  <strong>Insurance &amp; Cashless Billing</strong>
+                  <small>Paperwork &amp; desk help</small>
+                </span>
+              </a>
+
+              <a href="services.html#pharmacy" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">local_pharmacy</span>
+                <span>
+                  <strong>24/7 Pharmacy &amp; Emergency</strong>
+                  <small>Round-the-clock care support</small>
+                </span>
+              </a>
+
+              <a href="services.html#visiting-hours" class="cw-icon-link">
+                <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                <span>
+                  <strong>Visiting Hours &amp; Patient Guide</strong>
+                  <small>Timings, lifts &amp; parking</small>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="doctors.html" class="cw-nav-link">Doctors</a>
+
+        <!-- Menu 3: Health Library -->
+        <div class="cw-nav-item is-mega">
+          <button type="button" class="cw-nav-trigger" aria-expanded="false" aria-controls="menuLibrary">
+            Health Library
+            <span class="material-symbols-outlined cw-chevron" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="cw-menu-wrap cw-mega" id="menuLibrary">
+            <div class="cw-panel">
+              <div class="cw-mega-grid">
+                <div>
+                  <p class="cw-col-title">Browse Topics</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#heart-health">Heart Health</a></li>
+                    <li><a href="health-library.html#child-care">Child Care &amp; Vaccines</a></li>
+                    <li><a href="health-library.html#bone-joint">Bone &amp; Joint Pain</a></li>
+                    <li><a href="health-library.html#fevers-diabetes">Common Fevers &amp; Diabetes</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="cw-col-title">Quick Guides</p>
+                  <ul class="cw-text-list">
+                    <li><a href="health-library.html#conditions-az">A&ndash;Z Conditions Directory</a></li>
+                    <li><a href="health-library.html#er-vs-opd">ER vs. OPD Guide</a></li>
+                    <li><a href="health-library.html#preventive-tips">Preventive Health Tips</a></li>
+                  </ul>
+                </div>
+
+                <aside class="cw-highlight-card cw-highlight-article">
+                  <span class="cw-article-tag">Featured Guide</span>
+                  <h3>When should you get a routine heart check?</h3>
+                  <p>Simple signs, recommended ages, and what happens during a basic ECG visit.</p>
+                  <a href="health-library.html#heart-check-guide" class="cw-highlight-btn">
+                    Read guide
+                    <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="index.html#about" class="cw-nav-link">About</a>
+        <a href="contact.html" class="cw-nav-link">Contact</a>
+        <a href="contact.html#book" class="cw-book-btn cw-book-mobile">Book Appointment</a>
+      </nav>
+
+      <div class="cw-header-right">
+        <a href="contact.html#book" class="cw-book-btn cw-book-desktop">Book Appointment</a>
+        <button type="button" class="cw-hamburger" id="cwHamburger" aria-label="Open menu" aria-expanded="false" aria-controls="cwNav">
+          <span class="material-symbols-outlined" id="cwHamburgerIcon" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="cw-page">
+
+    <!-- Page Intro + Quick Jump Pills -->
+    <section class="cw-page-hero">
+      <div class="cw-wrap">
+        <nav class="cw-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Health Library</span>
+        </nav>
+
+        <h1>Health Library</h1>
+        <p class="cw-page-lead">
+          Clear, plain-language overviews of common conditions, everyday warning signs, and when to book a routine OPD visit versus coming straight to Emergency.
+        </p>
+
+        <div class="cw-jump-pills" aria-label="Jump to health library section">
+          <a href="#conditions-az">A&ndash;Z Conditions</a>
+          <a href="#browse-topics">Browse Topics</a>
+          <a href="#er-vs-opd">ER vs. OPD Guide</a>
+          <a href="#preventive-tips">Preventive Guides</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. A–Z Conditions Directory (#conditions-az) -->
+    <section class="cw-section" id="conditions-az">
+      <div class="cw-wrap">
+        <div class="cw-az-head">
+          <div class="cw-section-head">
+            <p class="cw-eyebrow">Directory</p>
+            <h2>A&ndash;Z Conditions</h2>
+            <p>Tap a letter or type a symptom below. Click any condition card to read a short overview.</p>
+          </div>
+
+          <div class="cw-az-search-wrap">
+            <label for="cwCondSearch" class="cw-sr-only">Search conditions or symptoms</label>
+            <input type="search" id="cwCondSearch" class="cw-az-search" placeholder='Search (e.g. "sugar", "migraine", "cough")'>
+          </div>
+        </div>
+
+        <!-- JavaScript fills this bar with All + A through Z buttons -->
+        <div class="cw-az-bar" id="cwAzBar" role="group" aria-label="Filter conditions by first letter"></div>
+
+        <!-- JavaScript fills this grid with matching condition cards -->
+        <div class="cw-cond-grid" id="cwCondList" aria-live="polite"></div>
+
+        <p class="cw-cond-empty is-hidden" id="cwCondEmpty">
+          No condition matched that filter. Tap <strong>All</strong> or try a simpler word like &ldquo;blood&rdquo;, &ldquo;fever&rdquo;, or &ldquo;pain&rdquo;.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. Browse Topics (matches mega-menu links!) -->
+    <section class="cw-section cw-section-alt" id="browse-topics">
+      <div class="cw-wrap">
+        <div class="cw-section-head">
+          <p class="cw-eyebrow">Topics</p>
+          <h2>Browse by Health Area</h2>
+          <p>Jump straight to the department that handles each common concern.</p>
+        </div>
+
+        <div class="cw-topic-grid">
+          <article class="cw-topic-card" id="heart-health">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">cardiology</span>
+            <h3>Heart Health</h3>
+            <p>Blood pressure, cholesterol, palpitations, and routine ECG checks.</p>
+            <a href="departments.html#cardiology" class="cw-text-link">See Cardiology &rarr;</a>
+          </article>
+
+          <article class="cw-topic-card" id="child-care">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">child_care</span>
+            <h3>Child Care &amp; Vaccines</h3>
+            <p>Newborn checkups, immunisation schedules, and seasonal childhood fevers.</p>
+            <a href="departments.html#paediatrics" class="cw-text-link">See Paediatrics &rarr;</a>
+          </article>
+
+          <article class="cw-topic-card" id="bone-joint">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">orthopedics</span>
+            <h3>Bone &amp; Joint Pain</h3>
+            <p>Knee wear, back stiffness, sports sprains, and fracture recovery basics.</p>
+            <a href="departments.html#orthopaedics" class="cw-text-link">See Orthopaedics &rarr;</a>
+          </article>
+
+          <article class="cw-topic-card" id="fevers-diabetes">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">thermostat</span>
+            <h3>Common Fevers &amp; Diabetes</h3>
+            <p>Everyday infections, blood sugar tracking, thyroid care, and adult checkups.</p>
+            <a href="departments.html#general-medicine" class="cw-text-link">See General Medicine &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ER vs. OPD Guide (#er-vs-opd — Cleveland Clinic clarity pattern) -->
+    <section class="cw-section" id="er-vs-opd">
+      <div class="cw-wrap">
+        <div class="cw-section-head">
+          <p class="cw-eyebrow">Where To Go</p>
+          <h2>ER vs. OPD Guide</h2>
+          <p>Not sure whether to book a regular appointment or head straight to Emergency? Use this quick guide.</p>
+        </div>
+
+        <div class="cw-split-grid">
+          <article class="cw-urgent-card">
+            <span class="material-symbols-outlined cw-card-icon cw-icon-red" aria-hidden="true">emergency</span>
+            <h3>Go to Emergency (24/7) or Call 108</h3>
+            <p>For sudden, severe, or worsening symptoms that cannot wait for a morning appointment.</p>
+            <ul class="cw-bullet-list">
+              <li>Chest pressure, pain spreading to arm/jaw, or trouble breathing</li>
+              <li>Sudden face drooping, arm weakness, or slurred speech</li>
+              <li>Heavy bleeding, major falls, burns, or suspected fractures</li>
+              <li>High fever with confusion, fainting, or seizures</li>
+            </ul>
+            <a href="tel:108" class="cw-btn cw-btn-red">Call Emergency: 108</a>
+          </article>
+
+          <article class="cw-info-panel">
+            <span class="material-symbols-outlined cw-card-icon" aria-hidden="true">calendar_month</span>
+            <h3>Book a Planned OPD Visit</h3>
+            <p>For stable, ongoing concerns where a calm consultation and lab review work best.</p>
+            <ul class="cw-bullet-list">
+              <li>Mild cough, cold, sore throat, or low-grade fever</li>
+              <li>Ongoing diabetes, blood pressure, or thyroid follow-ups</li>
+              <li>Recurring headaches, mild joint aches, or skin rashes</li>
+              <li>Annual checkups, vaccinations, and second opinions</li>
+            </ul>
+            <a href="contact.html#book" class="cw-btn cw-btn-solid">Book OPD Appointment</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Preventive Health Guides (#preventive-tips + Featured #heart-check-guide) -->
+    <section class="cw-section cw-section-alt" id="preventive-tips">
+      <div class="cw-wrap">
+        <div class="cw-section-head">
+          <p class="cw-eyebrow">Readable Guides</p>
+          <h2>Preventive Health Tips</h2>
+          <p>Short practical reads written in everyday words. Click any card to open the full guide.</p>
+        </div>
+
+        <div class="cw-guide-cards">
+          <article class="cw-read-card is-featured" id="heart-check-guide">
+            <span class="cw-read-tag">Featured &middot; Heart</span>
+            <h3>When should you get a routine heart check?</h3>
+            <p>Simple signs, recommended checkup ages, and what actually happens during a basic ECG visit.</p>
+            <button type="button" class="cw-read-btn" data-guide="heart-check">
+              Read guide <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="cw-read-card">
+            <span class="cw-read-tag">Paediatrics</span>
+            <h3>A parent&rsquo;s simple guide to routine vaccinations</h3>
+            <p>What to carry on vaccine day, normal mild reactions, and when to ring your paediatrician.</p>
+            <button type="button" class="cw-read-btn" data-guide="child-vaccines">
+              Read guide <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="cw-read-card">
+            <span class="cw-read-tag">Bones &amp; Joints</span>
+            <h3>Everyday habits for calmer knees and backs</h3>
+            <p>Desk posture resets, gentle walking tips, and early stiffness signs worth checking.</p>
+            <button type="button" class="cw-read-btn" data-guide="joint-care">
+              Read guide <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="cw-read-card">
+            <span class="cw-read-tag">Preventive Care</span>
+            <h3>Why blood pressure &amp; sugar checks matter early</h3>
+            <p>Many people feel completely normal while numbers quietly rise&mdash;here is how simple tracking helps.</p>
+            <button type="button" class="cw-read-btn" data-guide="sugar-bp">
+              Read guide <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Single Reusable Readable Guide Modal (scrollable so buttons never clip!) -->
+  <div class="cw-modal-backdrop" id="cwGuideModal" role="dialog" aria-modal="true" aria-labelledby="cwModalTitle" aria-hidden="true">
+    <div class="cw-modal-box">
+      <div class="cw-modal-head">
+        <div>
+          <span class="cw-read-tag" id="cwModalTag">Guide</span>
+          <h2 id="cwModalTitle">Guide Title</h2>
+        </div>
+        <button type="button" class="cw-modal-close" id="cwModalClose" aria-label="Close guide">&times;</button>
+      </div>
+
+      <div class="cw-modal-body">
+        <p class="cw-modal-summary" id="cwModalSummary"></p>
+
+        <h3 class="cw-modal-sub">Key points to know</h3>
+        <ul class="cw-bullet-list" id="cwModalList"></ul>
+
+        <div class="cw-modal-callout">
+          <strong>When to see a doctor</strong>
+          <p id="cwModalWhen"></p>
+        </div>
+
+        <p class="cw-modal-note">
+          Educational summary only (demo content) &mdash; this does not replace personal medical advice from a qualified doctor.
+        </p>
+      </div>
+
+      <div class="cw-modal-foot">
+        <button type="button" class="cw-btn cw-btn-outline" id="cwModalCloseBtn">Close</button>
+        <a href="contact.html#book" class="cw-btn cw-btn-solid" id="cwModalBookLink">Book a Consultation</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="cw-page-footer">
+    <div class="cw-wrap cw-footer-row">
+      <div>
+        <strong>CareWell Hospital</strong>
+        <p>Portfolio demo page &mdash; Tiruchirappalli (educational placeholder content only).</p>
+      </div>
+      <div class="cw-footer-links">
+        <a href="index.html">Home</a>
+        <a href="departments.html">Departments</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
